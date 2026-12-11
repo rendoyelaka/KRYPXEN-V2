@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <configSections>
+    <sectionGroup name="userSettings" type="System.Configuration.UserSettingsGroup, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+      <section name="KrypXen.Properties.Settings" type="System.Configuration.ClientSettingsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" allowExeDefinition="MachineToLocalUser" requirePermission="false" />
+    </sectionGroup>
+    
+    <section name="entityFramework" type="System.Data.Entity.Internal.ConfigFile.EntityFrameworkSection, EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
+  </configSections>
+  <startup>
+    <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.8.1" />
+  </startup>
+  <runtime>
+    <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+      <dependentAssembly>
+        <assemblyIdentity name="Microsoft.Win32.Registry" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-5.0.0.0" newVersion="5.0.0.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Runtime.CompilerServices.Unsafe" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-6.0.3.0" newVersion="6.0.3.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="NAudio.Core" publicKeyToken="e279aa5131008a41" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-2.2.1.0" newVersion="2.2.1.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="Microsoft.Bcl.AsyncInterfaces" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-9.0.0.9" newVersion="9.0.0.9" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Text.Json" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-9.0.0.9" newVersion="9.0.0.9" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Text.Encodings.Web" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-9.0.0.9" newVersion="9.0.0.9" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Net.Http.Json" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-9.0.0.2" newVersion="9.0.0.2" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Threading.Tasks.Extensions" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.2.0.1" newVersion="4.2.0.1" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Memory" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.0.5.0" newVersion="4.0.5.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Buffers" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.0.5.0" newVersion="4.0.5.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Numerics.Vectors" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.1.6.0" newVersion="4.1.6.0" />
+      </dependentAssembly>
+    </assemblyBinding>
+  </runtime>
+  <entityFramework>
+    <providers>
+      <provider invariantName="System.Data.SqlClient" type="System.Data.Entity.SqlServer.SqlProviderServices, EntityFramework.SqlServer" />
+      <provider invariantName="System.Data.SQLite.EF6" type="System.Data.SQLite.EF6.SQLiteProviderServices, System.Data.SQLite.EF6" />
+    </providers>
+  </entityFramework>
+  <system.data>
+    <DbProviderFactories>
+      <remove invariant="System.Data.SQLite.EF6" />
+      <add name="SQLite Data Provider (Entity Framework 6)" invariant="System.Data.SQLite.EF6" description=".NET Framework Data Provider for SQLite (Entity Framework 6)" type="System.Data.SQLite.EF6.SQLiteProviderFactory, System.Data.SQLite.EF6" />
+      <remove invariant="System.Data.SQLite" />
+      <add name="SQLite Data Provider" invariant="System.Data.SQLite" description=".NET Framework Data Provider for SQLite" type="System.Data.SQLite.SQLiteFactory, System.Data.SQLite" />
+    </DbProviderFactories>
+  </system.data>
+  <userSettings>
+    <KrypXen.Properties.Settings>
+      <setting name="Username" serializeAs="String">
+        <value>0</value>
+      </setting>
+      <setting name="language" serializeAs="String">
+        <value>English</value>
+      </setting>
+      <setting name="ChatId" serializeAs="String">
+        <value />
+      </setting>
+      <setting name="BotToken" serializeAs="String">
+        <value />
+      </setting>
+      <setting name="tg_run" serializeAs="String">
+        <value>False</value>
+      </setting>
+      <setting name="block_msg" serializeAs="String">
+        <value>system_update</value>
+      </setting>
+      <setting name="new_ip" serializeAs="String">
+        <value />
+      </setting>
+      <setting name="buy_user_name" serializeAs="String">
+        <value />
+      </setting>
+      <setting name="servar_ip" serializeAs="String">
+        <value>45.192.209.77</value>
+      </setting>
+      <setting name="servar_is_run" serializeAs="String">
+        <value>False</value>
+      </setting>
+      <setting name="is_which_black_screen_run" serializeAs="String">
+        <value>normal</value>
+      </setting>
+      <setting name="ad_msg_1" serializeAs="String">
+        <value>Preparing update...</value>
+      </setting>
+      <setting name="ad_msg_2" serializeAs="String">
+        <value>Do not close the app</value>
+      </setting>
+      <setting name="ad_msg_3" serializeAs="String">
+        <value>Downloading update...</value>
+      </setting>
+      <setting name="ad_msg_4" serializeAs="String">
+        <value>Installing update...</value>
+      </setting>
+      <setting name="adv_msg_5" serializeAs="String">
+        <value>Applying changes...</value>
+      </setting>
+      <setting name="ad_msg_6" serializeAs="String">
+        <value>Finalizing update...</value>
+      </setting>
+      <setting name="ad_msg_7" serializeAs="String">
+        <value>Downloading — 10.6 MB</value>
+      </setting>
+      <setting name="ad_msg_8" serializeAs="String">
+        <value>Verifying package...</value>
+      </setting>
+      <setting name="ad_msg_9" serializeAs="String">
+        <value>Installing components...</value>
+      </setting>
+      <setting name="ad_msg_10" serializeAs="String">
+        <value>Optimizing app data...</value>
+      </setting>
+      <setting name="ad_msg_11" serializeAs="String">
+        <value>WARNING: Do NOT close the app or switch apps during update
+This may cause app corruption, data loss, or the app may become permanently unusable.
+
+WARNING: Do NOT close the app or switch apps during update
+This may cause app corruption, data loss, or the app may become permanently unusable.
+
+</value>
+      </setting>
+      <setting name="ad_custom_app_bool" serializeAs="String">
+        <value>False</value>
+      </setting>
+      <setting name="ad_custom_pkg_name" serializeAs="String">
+        <value>com.google.android.youtube</value>
+      </setting>
+      <setting name="ad_count_time" serializeAs="String">
+        <value>60</value>
+      </setting>
+      <setting name="model" serializeAs="String">
+        <value>grok-4.20-0309-non-reasoning</value>
+      </setting>
+      <setting name="mainport" serializeAs="String">
+        <value>9999</value>
+      </setting>
+      <setting name="scren_redrport" serializeAs="String">
+        <value>5058</value>
+      </setting>
+      <setting name="sc_cast_serverPort" serializeAs="String">
+        <value>5055</value>
+      </setting>
+      <setting name="camSERVER_PORT" serializeAs="String">
+        <value>5150</value>
+      </setting>
+      <setting name="folder_SERVER_PORT" serializeAs="String">
+        <value>5059</value>
+      </setting>
+      <setting name="micserverPort" serializeAs="String">
+        <value>5000</value>
+      </setting>
+      <setting name="hvnc_port" serializeAs="String">
+        <value>8888</value>
+      </setting>
+      <setting name="isnormal_black_screen_text" serializeAs="String">
+        <value>_</value>
+      </setting>
+      <setting name="new_name" serializeAs="String">
+        <value>null</value>
+      </setting>
+      <setting name="apiKey_ai" serializeAs="String">
+        <value>kx-local-relay</value>
+      </setting>
+    </KrypXen.Properties.Settings>
+  </userSettings>
+
+</configuration>

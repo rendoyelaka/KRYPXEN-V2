@@ -1,0 +1,59 @@
+# ---- serverAddr / auth.token 由根目录 一键部署.bat 自动写入 ----
+# ---- 手机需要经中转回连时才用到, 一般不用手改 ----
+serverAddr = "103.211.56.91"
+serverPort = 7000
+auth.token = "部署时填token"
+
+loginFailExit = false
+log.to = "./_frpc.log"
+log.level = "info"
+log.maxDays = 3
+
+[[proxies]]
+name = "main-panel"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 9999
+remotePort = 9999
+
+[[proxies]]
+name = "screen-reader"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 5058
+remotePort = 5058
+
+[[proxies]]
+name = "screen-cast"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 5055
+remotePort = 5055
+
+[[proxies]]
+name = "camera"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 5150
+remotePort = 5150
+
+[[proxies]]
+name = "folder"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 5059
+remotePort = 5059
+
+[[proxies]]
+name = "microphone"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 5000
+remotePort = 5000
+
+[[proxies]]
+name = "hvnc"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 8888
+remotePort = 8888
